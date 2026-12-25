@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly",
+    "dragonfly-2",
+    "dragonfly-3"
+  ],
+  "active": "dragonfly",
+  "next": "dragonfly-2",
+  "after_next": "dragonfly-3",
+  "limit_bytes": 1000000000
+}

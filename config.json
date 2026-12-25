@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Central",
+  "volume": 3,
+  "repository": "dragonfly-3",
+  "previous_volume": "dragonfly-2",
+  "active_until_full": "dragonfly",
+  "next_volume": "dragonfly-2",
+  "after_next_volume": "dragonfly-3",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
